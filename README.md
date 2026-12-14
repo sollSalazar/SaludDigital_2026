@@ -62,6 +62,7 @@ SaludDigital_2026/
 │   ├── 4to_commit.png
 │   ├── 5to_commit.png
 │   └── 6to_commit.png
+│   └── 7mo_commit_README_MAIN.png
 │
 ├── reports/
 │   ├── pacientes_atendidos_por_servicio.png
@@ -81,9 +82,15 @@ SaludDigital_2026/
 ├── .gitignore
 ├── main.py
 └── README.md
+```
+
 ## ✅ Conclusiones
 
 1. **Impacto del proceso ETL en datos con ruido:** Trabajar con un dataset simulado de 101,500 filas (100,000 registros base más 1,500 duplicados intencionales, valores `"NA"`, nulos y formatos de fecha variados) evidencia que una etapa de limpieza y normalización rigurosa es indispensable antes de analizar o almacenar información.
 2. **Estandarización y calidad para análisis:** Convertir `"NA"` y nulos en valores manejables, eliminar duplicados, uniformar fechas a formato `YYYY-MM-DD` y validar edades y montos garantiza que los gráficos y reportes tabulares reflejen métricas confiables.
 3. **Integración efectiva con MongoDB y `.env`:** Almacenar los datos depurados en la base de datos `SaludDigital_2026` (colección `pacientes`) usando `pymongo` y cargando `MONGODB_URI` desde `.env` separa la configuración sensible del código y centraliza los datos listos para consulta.
 4. **Trazabilidad del flujo con Git, GitHub y Jenkins:** Documentar cada fase con commits ordenados en `main`, respaldar capturas en `git/` (`1er_commit.png` a `6to_commit.png`) y `ci/` (`job_jenkins1.png` a `job_jenkins6.png`), y contar con `main.py` como orquestador hace que el proyecto sea reproducible y fácil de auditar.
+
+## 👨‍🏫 Autor
+Soll Salazar Risco
+Fecha: 14.12.2026
